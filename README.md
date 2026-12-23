@@ -33,5 +33,6 @@ library with the kit's vendored protocol shim in `vendor/`.
 
 ## Dev window
 
-Graded locally with the competition kit: net PnL about +650 USDC on
-10,000 capital, 10 trades, max drawdown about 0.8%, guardrails met.
+Graded locally with the competition kit: net PnL about +651 USDC on
+10,000 capital, 12 trades, max drawdown about 0.8%, guardrails met,
+action log reproduced byte for byte on regrade.
